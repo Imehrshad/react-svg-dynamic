@@ -151,7 +151,3 @@ import { DynamicSvg, Spinner } from "react-svg-dynamic";
 - Loading state automatically handles network delays and errors.
 
 ---
-
-## License
-
-MIT
